@@ -16,33 +16,33 @@ Finally, your goal is to implement a **Congestion Control** scheme to adapt the 
 This wiki consists of five main parts.
 
 We first explain how you can ask questions, access the repo as well as the submission and grading process:
-- [1.1 Access](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/1.1-Access): Tutorial to access your repo to run test cases and modify your implementation.
-- [1.2 Collaboration over GitHub](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/1.2-Collaboration-over-GitHub): Using GitHub to collaborate with other members of your group.
-- [1.3 Submission](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/1.3-Submission): Instructions to submit your work at the end of the project. 
-- [1.4 Grading](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/1.4-Grading): How we use the test framework to compute your grades. 
-- [1.5 Questions](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/1.5-Questions): Where to ask questions in case you need help or something is unclear?
-- [1.6 Important remarks](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/1.6-Important-remarks): This section explains our policies regarding plagiarism and misuse of resources. 
+- [1.1 Access](https://github.com/cos-461/transport/wiki/1.1-Access): Tutorial to access your repo to run test cases and modify your implementation.
+- [1.2 Collaboration over GitHub](https://github.com/cos-461/transport/wiki/1.2-Collaboration-over-GitHub): Using GitHub to collaborate with other members of your group.
+- [1.3 Submission](https://github.com/cos-461/transport/wiki/1.3-Submission): Instructions to submit your work at the end of the project. 
+- [1.4 Grading](https://github.com/cos-461/transport/wiki/1.4-Grading): How we use the test framework to compute your grades. 
+- [1.5 Questions](https://github.com/cos-461/transport/wiki/1.5-Questions): Where to ask questions in case you need help or something is unclear?
+- [1.6 Important remarks](https://github.com/cos-461/transport/wiki/1.6-Important-remarks): This section explains our policies regarding plagiarism and misuse of resources. 
 
 Afterward, we introduce the basic Go-Back-N protocol:
-- [2.1 General design](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/2.1-General-design): This section gives an overview of the Go-Back-N (GBN) protocol that you will implement.
-- [2.2 Sender details](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/2.2-Sender-details): Explains the state machine and the provided python skeleton of the sender.
-- [2.3 Receiver details](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/2.3-Receiver-details): Explains the state machine and the provided python skeleton of the receiver.
+- [2.1 General design](https://github.com/cos-461/transport/wiki/2.1-General-design): This section gives an overview of the Go-Back-N (GBN) protocol that you will implement.
+- [2.2 Sender details](https://github.com/cos-461/transport/wiki/2.2-Sender-details): Explains the state machine and the provided python skeleton of the sender.
+- [2.3 Receiver details](https://github.com/cos-461/transport/wiki/2.3-Receiver-details): Explains the state machine and the provided python skeleton of the receiver.
 
 Then, we highlight the actual tasks you have to solve as part of the reliable transport project:
-- [3.1 General information](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/3.1-General-information): This section gives some high-level information and guidelines.
-- [3.2 Basic GBN implementation](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/3.2-Basic-GBN-implementation): The first task consists of implementing the basic GBN functionality.
-- [3.3 Selective repeat](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/3.3-Selective-repeat): In the second task, you will implement Selective Repeat (SREP).
-- [3.4 Selective acknowledgment](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/3.4-Selective-acknowledgment): The third task is to implement Selective Acknowledgments (SACK).
-- [3.5 Congestion control](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/3.5-congestion-control): Finally, the task four is to adapt the send rate to your available bandwidth.
+- [3.1 General information](https://github.com/cos-461/transport/wiki/3.1-General-information): This section gives some high-level information and guidelines.
+- [3.2 Basic GBN implementation](https://github.com/cos-461/transport/wiki/3.2-Basic-GBN-implementation): The first task consists of implementing the basic GBN functionality.
+- [3.3 Selective repeat](https://github.com/cos-461/transport/wiki/3.3-Selective-repeat): In the second task, you will implement Selective Repeat (SREP).
+- [3.4 Selective acknowledgment](https://github.com/cos-461/transport/wiki/3.4-Selective-acknowledgment): The third task is to implement Selective Acknowledgments (SACK).
+- [3.5 Congestion control](https://github.com/cos-461/transport/wiki/3.5-congestion-control): Finally, the task four is to adapt the send rate to your available bandwidth.
 
 Followed by a detailed introduction to the available test framework:
-- [4.1 Overview](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/4.1-Overview): What is the test framework and how can you use it.
-- [4.2 Local execution](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/4.2-Local-execution): This section describes how you can run your sender against your receiver.
-- [4.3 Test sequences](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/4.3-Test-sequences): This section introduces the most important aspect of the test framework: running test cases. It also explains how to debug your implementation.
+- [4.1 Overview](https://github.com/cos-461/transport/wiki/4.1-Overview): What is the test framework and how can you use it.
+- [4.2 Local execution](https://github.com/cos-461/transport/wiki/4.2-Local-execution): This section describes how you can run your sender against your receiver.
+- [4.3 Test sequences](https://github.com/cos-461/transport/wiki/4.3-Test-sequences): This section introduces the most important aspect of the test framework: running test cases. It also explains how to debug your implementation.
 
 Finally, we also give you some programming tips:
-- [5.1 Python](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/5.1-Python): This section introduces essential and useful python concepts.
-- [5.2 Scapy](https://github.com/YuchiPC/Reliable-Transport-Wiki/wiki/5.2-Scapy): Here, we introduce the relevant aspects of the scapy library.
+- [5.1 Python](https://github.com/cos-461/transport/wiki/5.1-Python): This section introduces essential and useful python concepts.
+- [5.2 Scapy](https://github.com/cos-461/transport/wiki/5.2-Scapy): Here, we introduce the relevant aspects of the scapy library.
 
 ## Credits 
 The Reliable Transport project is originally part of the [Communication Networks Course](https://comm-net.ethz.ch/) at ETH taught by Prof. Laurent Vanbever from the [Networked Systems Group](https://nsg.ee.ethz.ch/).
