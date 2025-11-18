@@ -39,6 +39,7 @@ Followed by a detailed introduction to the available test framework:
 - [4.1 Overview](https://github.com/cos-461/transport/wiki/4.1-Overview): What is the test framework and how can you use it.
 - [4.2 Local execution](https://github.com/cos-461/transport/wiki/4.2-Local-execution): This section describes how you can run your sender against your receiver.
 - [4.3 Test sequences](https://github.com/cos-461/transport/wiki/4.3-Test-sequences): This section introduces the most important aspect of the test framework: running test cases. It also explains how to debug your implementation.
+- [4.4 Public test overview](https://github.com/cos-461/transport/wiki/4.4-Public-test-overview): This section goes over all public test case and explain what each test does at a high level for more information
 
 Finally, we also give you some programming tips:
 - [5.1 Python](https://github.com/cos-461/transport/wiki/5.1-Python): This section introduces essential and useful python concepts.

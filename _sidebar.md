@@ -20,6 +20,7 @@
    [4.1 Overview](https://github.com/cos-461/transport/wiki/4.1-Overview)\
    [4.2 Local execution](https://github.com/cos-461/transport/wiki/4.2-Local-execution)\
    [4.3 Test sequences](https://github.com/cos-461/transport/wiki/4.3-Test-sequences)
+   [4.4 Public test Overview](https://github.com/cos-461/transport/wiki/4.4-Public-test-overview)
 5. Programming tips\
    [5.1 Python](https://github.com/cos-461/transport/wiki/5.1-Python)\
    [5.2 Scapy](https://github.com/cos-461/transport/wiki/5.2-Scapy)
